@@ -105,25 +105,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## The Fates Gathering in the Stars
+## A20: Virginia Dining Room, 1758
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/94105fa4-8d1c-cbbd-bd02-80d77e8f0a84/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/e034ae55-c82d-c63a-6bb3-5e2236f370ac/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Elihu Vedder (American, 1836–1923)
+**Artist:** Designed by Narcissa Niblack Thorne, American, 1882–1966
 
-**Date:** 1887
+**Date:** c. 1940
 
-**Medium:** Oil on canvas
+**Medium:** Miniature room, mixed media
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/74967)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/45369)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
