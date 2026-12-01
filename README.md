@@ -106,25 +106,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## A20: Virginia Dining Room, 1758
+## The Music Lesson
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/e034ae55-c82d-c63a-6bb3-5e2236f370ac/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/c6c6a21a-b985-35d9-b0ef-a2b798ad9fba/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Designed by Narcissa Niblack Thorne, American, 1882–1966
+**Artist:** Jacob Ochtervelt (Dutch, 1634-1682)
 
-**Date:** c. 1940
+**Date:** 1671
 
-**Medium:** Miniature room, mixed media
+**Medium:** Oil on canvas
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/45369)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/16398)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
