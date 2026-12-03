@@ -107,25 +107,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## The Music Lesson
+## Necklace with Pendant
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/c6c6a21a-b985-35d9-b0ef-a2b798ad9fba/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/52bacfeb-ef40-05ae-1f0d-dd3bbf320570/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Jacob Ochtervelt (Dutch, 1634-1682)
+**Artist:** Roman; probably Egypt
 
-**Date:** 1671
+**Date:** 2nd-3rd century
 
-**Medium:** Oil on canvas
+**Medium:** Gold, garnet, and emerald
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/16398)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/807)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
