@@ -108,25 +108,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## Necklace with Pendant
+## Self-Portrait
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/52bacfeb-ef40-05ae-1f0d-dd3bbf320570/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/eb2cd58f-db63-0236-cebd-7ca8e63eda54/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Roman; probably Egypt
+**Artist:** Frédéric Bazille (French, 1841-1870)
 
-**Date:** 2nd-3rd century
+**Date:** 1865–66
 
-**Medium:** Gold, garnet, and emerald
+**Medium:** Oil on canvas
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/807)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/110661)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
