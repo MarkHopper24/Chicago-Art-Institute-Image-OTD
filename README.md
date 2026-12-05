@@ -109,25 +109,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## Self-Portrait
+## The Customs House at Varengeville
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/eb2cd58f-db63-0236-cebd-7ca8e63eda54/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/2b30e687-4526-f487-cedc-448b3188fd19/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Frédéric Bazille (French, 1841-1870)
+**Artist:** Claude Monet (French, 1840–1926)
 
-**Date:** 1865–66
+**Date:** 1897
 
 **Medium:** Oil on canvas
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/110661)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/16542)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
