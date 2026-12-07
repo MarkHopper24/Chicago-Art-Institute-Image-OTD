@@ -111,25 +111,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## Rabbit Warren at Pontoise, Snow
+## Kanbara: Evening Snow (Kanbara, yoru no yuki), from the series "Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi no uchi)," also known as the Hoeido Tokaido
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/053f9be8-3617-c4ef-36cd-1deb5e13b288/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/c287562e-816e-096c-022a-b05199ba4b8f/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Camille Pissarro (French, 1830–1903)
+**Artist:** Utagawa Hiroshige 歌川 広重, Japanese, 1797-1858
 
-**Date:** 1879
+**Date:** c. 1833/34
 
-**Medium:** Oil on canvas
+**Medium:** Color woodblock print; oban
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/20530)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/25613)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
