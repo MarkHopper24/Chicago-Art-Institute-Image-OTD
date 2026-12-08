@@ -112,25 +112,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## Kanbara: Evening Snow (Kanbara, yoru no yuki), from the series "Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi no uchi)," also known as the Hoeido Tokaido
+## Still Life: Corner of a Table
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/c287562e-816e-096c-022a-b05199ba4b8f/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/85d05bad-1205-6de5-e75c-ec9113a626ab/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Utagawa Hiroshige 歌川 広重, Japanese, 1797-1858
+**Artist:** Henri Fantin-Latour (French, 1836–1904)
 
-**Date:** c. 1833/34
+**Date:** 1873
 
-**Medium:** Color woodblock print; oban
+**Medium:** Oil on canvas
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/25613)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/75507)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
