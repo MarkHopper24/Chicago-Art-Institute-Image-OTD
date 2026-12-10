@@ -114,25 +114,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## Portrait Head of Antinous
+## A7: New Hampshire Entrance Hall, 1799
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/b3c824b5-b972-ad4d-11c1-61334741129e/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/ae797904-92ea-315b-e05d-c9de1de7c663/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Roman
+**Artist:** Designed by Narcissa Niblack Thorne, American, 1882–1966
 
-**Date:** about 130-138
+**Date:** c. 1940
 
-**Medium:** Marble
+**Medium:** Miniature room, mixed media
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/13852)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/45333)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
