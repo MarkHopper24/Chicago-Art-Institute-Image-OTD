@@ -115,25 +115,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## A7: New Hampshire Entrance Hall, 1799
+## E20: French Library of the Louis XV Period, c. 1720
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/ae797904-92ea-315b-e05d-c9de1de7c663/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/2d6719e1-8c05-5d23-82fd-75297feca652/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
 **Artist:** Designed by Narcissa Niblack Thorne, American, 1882–1966
 
-**Date:** c. 1940
+**Date:** c. 1937
 
 **Medium:** Miniature room, mixed media
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/45333)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/117618)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
