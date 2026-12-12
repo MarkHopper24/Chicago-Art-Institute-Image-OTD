@@ -116,25 +116,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## E20: French Library of the Louis XV Period, c. 1720
+## Café Singer
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/2d6719e1-8c05-5d23-82fd-75297feca652/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/a867af78-9a29-c75b-33ab-2f21a2d92b3f/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Designed by Narcissa Niblack Thorne, American, 1882–1966
+**Artist:** Edgar Degas (French, 1834–1917)
 
-**Date:** c. 1937
+**Date:** 1879
 
-**Medium:** Miniature room, mixed media
+**Medium:** Oil on canvas
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/117618)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/84076)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
