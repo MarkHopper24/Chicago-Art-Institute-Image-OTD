@@ -117,25 +117,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## Café Singer
+## A View of Vianen with a Herdsman and Cattle by a River
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/a867af78-9a29-c75b-33ab-2f21a2d92b3f/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/571dac0d-3f2e-3463-814a-e56951bbe722/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Edgar Degas (French, 1834–1917)
+**Artist:** Aelbert Cuyp (Dutch, 1621–1691)
 
-**Date:** 1879
+**Date:** c. 1643–c. 1645
 
-**Medium:** Oil on canvas
+**Medium:** Oil on panel
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/84076)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/181702)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
