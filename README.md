@@ -118,25 +118,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## A View of Vianen with a Herdsman and Cattle by a River
+## A Family Meal
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/571dac0d-3f2e-3463-814a-e56951bbe722/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/d5b9b3c8-66b4-d061-43ee-307cc42e1ae6/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Aelbert Cuyp (Dutch, 1621–1691)
+**Artist:** Evert Pieters (Dutch, 1856–1932)
 
-**Date:** c. 1643–c. 1645
+**Date:** 1890s (?)
 
-**Medium:** Oil on panel
+**Medium:** Oil on canvas
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/181702)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/65847)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
