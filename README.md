@@ -119,25 +119,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## A Family Meal
+## Vessel in the Shape of a Bird
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/d5b9b3c8-66b4-d061-43ee-307cc42e1ae6/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/d8a0267f-1923-23a2-d464-f035e4911b27/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Evert Pieters (Dutch, 1856–1932)
+**Artist:** Moche, Trujillo, north coast, Peru
 
-**Date:** 1890s (?)
+**Date:** 100 BCE–500 CE
 
-**Medium:** Oil on canvas
+**Medium:** Ceramic and pigment
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/65847)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/6323)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
