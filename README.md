@@ -120,6 +120,7 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
 ## Vessel in the Shape of a Bird
@@ -139,6 +140,8 @@
 [View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/6323)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
