@@ -121,25 +121,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## Vessel in the Shape of a Bird
+## The Banks of the Marne in Winter
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/d8a0267f-1923-23a2-d464-f035e4911b27/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/3d950ecc-73f4-c28a-f216-0940b23fa5e8/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Moche, Trujillo, north coast, Peru
+**Artist:** Camille Pissarro (French, 1830–1903)
 
-**Date:** 100 BCE–500 CE
+**Date:** 1866
 
-**Medium:** Ceramic and pigment
+**Medium:** Oil on canvas
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/6323)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/6005)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
