@@ -122,25 +122,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## The Banks of the Marne in Winter
+## The Penitence of Saint John Chrysostom
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/3d950ecc-73f4-c28a-f216-0940b23fa5e8/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/8af9f580-f24d-dc9f-a295-c328c2fc8b7d/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Camille Pissarro (French, 1830–1903)
+**Artist:** Lucas Cranach the Elder, German, 1472-1553
 
-**Date:** 1866
+**Date:** 1509
 
-**Medium:** Oil on canvas
+**Medium:** Engraving in black on ivory laid paper
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/6005)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/13612)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
