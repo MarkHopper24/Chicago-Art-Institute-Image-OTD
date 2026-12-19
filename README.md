@@ -123,25 +123,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## The Penitence of Saint John Chrysostom
+## The Gulf Stream
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/8af9f580-f24d-dc9f-a295-c328c2fc8b7d/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/4a076002-dffe-54e9-5256-0691c3a65c3b/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Lucas Cranach the Elder, German, 1472-1553
+**Artist:** Winslow Homer, American, 1836-1910
 
-**Date:** 1509
+**Date:** probably 1899, dated by the artist "1889"
 
-**Medium:** Engraving in black on ivory laid paper
+**Medium:** Transparent watercolor, with touches of opaque watercolor and traces of blotting, over graphite, on moderately thick, moderately textured, ivory wove paper (lower edge trimmed)
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/13612)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/16794)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
