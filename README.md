@@ -124,25 +124,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## The Gulf Stream
+## The Abduction of the Sabine Women
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/4a076002-dffe-54e9-5256-0691c3a65c3b/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/c01c7f64-0098-a2d5-56c2-3eb0b28f68ae/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Winslow Homer, American, 1836-1910
+**Artist:** Luca Giordano (Italian, 1632–1705)
 
-**Date:** probably 1899, dated by the artist "1889"
+**Date:** c. 1675
 
-**Medium:** Transparent watercolor, with touches of opaque watercolor and traces of blotting, over graphite, on moderately thick, moderately textured, ivory wove paper (lower edge trimmed)
+**Medium:** Oil on canvas
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/16794)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/111620)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
