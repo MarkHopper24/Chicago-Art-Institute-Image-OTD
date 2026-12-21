@@ -125,25 +125,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## The Abduction of the Sabine Women
+## Te raau rahi (The Big Tree)
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/c01c7f64-0098-a2d5-56c2-3eb0b28f68ae/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/916405d1-1407-d90e-1be8-f8c77f26f546/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Luca Giordano (Italian, 1632–1705)
+**Artist:** Paul Gauguin (French, 1848–1903)
 
-**Date:** c. 1675
+**Date:** 1891
 
-**Medium:** Oil on canvas
+**Medium:** Oil on jute canvas
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/111620)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/111062)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
