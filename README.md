@@ -126,25 +126,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## Te raau rahi (The Big Tree)
+## Portrait of Napoleon III (1808–1873), Emperor
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/916405d1-1407-d90e-1be8-f8c77f26f546/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/a9ddb585-7336-f35c-bf4c-602c9b10cd53/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Paul Gauguin (French, 1848–1903)
+**Artist:** Designed by Marc-Laurent Bruyas (French, 1821–1896), Woven by Carquillat (French, 1803–1884), France, Lyon
 
-**Date:** 1891
+**Date:** 19th century
 
-**Medium:** Oil on jute canvas
+**Medium:** Silk, warp faced weft ribbed plain weave with plain interlacings of secondary binding warps, supplementary patterning wefts and self-patterning ground wefts; woven on loom with Jacquard attachment
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/111062)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/2139)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
