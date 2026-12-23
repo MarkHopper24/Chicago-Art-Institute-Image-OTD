@@ -127,25 +127,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## Portrait of Napoleon III (1808–1873), Emperor
+## Meetinghouse Hill, Roxbury, Massachusetts
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/a9ddb585-7336-f35c-bf4c-602c9b10cd53/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/498e45a7-5721-25dd-e26c-09b3e5b8010b/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Designed by Marc-Laurent Bruyas (French, 1821–1896), Woven by Carquillat (French, 1803–1884), France, Lyon
+**Artist:** John Ritto Penniman (American, c. 1782–1841)
 
-**Date:** 19th century
+**Date:** 1799
 
-**Medium:** Silk, warp faced weft ribbed plain weave with plain interlacings of secondary binding warps, supplementary patterning wefts and self-patterning ground wefts; woven on loom with Jacquard attachment
+**Medium:** Oil on canvas
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/2139)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/59455)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
