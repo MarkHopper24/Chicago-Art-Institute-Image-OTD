@@ -128,25 +128,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## Meetinghouse Hill, Roxbury, Massachusetts
+## Catskill Mountains
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/498e45a7-5721-25dd-e26c-09b3e5b8010b/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/842d212c-c755-f372-d73f-7d0581051c46/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** John Ritto Penniman (American, c. 1782–1841)
+**Artist:** George Inness (American, 1825–1894)
 
-**Date:** 1799
+**Date:** 1870
 
 **Medium:** Oil on canvas
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/59455)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/68388)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
