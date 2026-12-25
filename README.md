@@ -129,25 +129,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## Catskill Mountains
+## The Print Collector
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/842d212c-c755-f372-d73f-7d0581051c46/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/f1dce916-58a3-db57-d5cd-be0994dc98c7/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** George Inness (American, 1825–1894)
+**Artist:** Honoré Victorin Daumier (French, 1808–1879)
 
-**Date:** 1870
+**Date:** c. 1860
 
-**Medium:** Oil on canvas
+**Medium:** Oil on cradled panel
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/68388)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/6002)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
