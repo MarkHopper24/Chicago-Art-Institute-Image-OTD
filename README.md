@@ -130,25 +130,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## The Print Collector
+## A21: Virginia Parlor, 1758–87
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/f1dce916-58a3-db57-d5cd-be0994dc98c7/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/f11dfeb0-821b-6637-9d5a-3517317f2861/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Honoré Victorin Daumier (French, 1808–1879)
+**Artist:** Designed by Narcissa Niblack Thorne, American, 1882–1966
 
-**Date:** c. 1860
+**Date:** c. 1940
 
-**Medium:** Oil on cradled panel
+**Medium:** Miniature room, mixed media
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/6002)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/45372)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
