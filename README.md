@@ -131,25 +131,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## A21: Virginia Parlor, 1758–87
+## The Courtesan Sugawara of the Tsuruya and Her Attendant
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/f11dfeb0-821b-6637-9d5a-3517317f2861/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/9d8e3a2c-91cd-78b3-ded0-d610343edb03/full/558,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Designed by Narcissa Niblack Thorne, American, 1882–1966
+**Artist:** Isoda Koryusai, Japanese, 1735-1790
 
-**Date:** c. 1940
+**Date:** c. 1776/81
 
-**Medium:** Miniature room, mixed media
+**Medium:** Color woodblock print; hashira-e
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/45372)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/5157)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
