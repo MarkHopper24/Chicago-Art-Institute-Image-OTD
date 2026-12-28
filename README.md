@@ -132,25 +132,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## The Courtesan Sugawara of the Tsuruya and Her Attendant
+## The Adoration of the Magi
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/9d8e3a2c-91cd-78b3-ded0-d610343edb03/full/558,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/24c1565b-f22d-fb73-4a7f-f35bcb3dcc09/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Isoda Koryusai, Japanese, 1735-1790
+**Artist:** Attributed to Raffaello Botticini (Italian, 1477–c.1520)
 
-**Date:** c. 1776/81
+**Date:** c. 1495
 
-**Medium:** Color woodblock print; hashira-e
+**Medium:** Tempera on panel
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/5157)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/25743)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
