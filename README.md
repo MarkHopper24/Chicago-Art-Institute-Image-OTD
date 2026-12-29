@@ -133,25 +133,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## The Adoration of the Magi
+## A24: Virginia Entrance Hall, 1751–55
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/24c1565b-f22d-fb73-4a7f-f35bcb3dcc09/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/c2edb8ee-ff34-11eb-0be1-434f60025fb4/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Attributed to Raffaello Botticini (Italian, 1477–c.1520)
+**Artist:** Designed by Narcissa Niblack Thorne, American, 1882–1966
 
-**Date:** c. 1495
+**Date:** c. 1940
 
-**Medium:** Tempera on panel
+**Medium:** Miniature room, mixed media
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/25743)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/45379)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
