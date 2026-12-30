@@ -134,13 +134,14 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## A24: Virginia Entrance Hall, 1751–55
+## A36: California Living Room, 1850–75
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/c2edb8ee-ff34-11eb-0be1-434f60025fb4/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/83c22e5b-9eb2-9a2f-138d-503da211f3d7/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
@@ -150,9 +151,11 @@
 
 **Medium:** Miniature room, mixed media
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/45379)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/45415)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
