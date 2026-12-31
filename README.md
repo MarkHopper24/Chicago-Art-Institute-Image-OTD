@@ -135,25 +135,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## A36: California Living Room, 1850–75
+## Column-Krater (Mixing Bowl)
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/83c22e5b-9eb2-9a2f-138d-503da211f3d7/full/1200,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/4c8f7420-eab0-ab61-5004-fb78ffff27b6/full/1138,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Designed by Narcissa Niblack Thorne, American, 1882–1966
+**Artist:** Attributed to the Painter of London E 489, Greek; Athens
 
-**Date:** c. 1940
+**Date:** about 450 BCE
 
-**Medium:** Miniature room, mixed media
+**Medium:** terracotta, red-figure
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/45415)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/250)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
