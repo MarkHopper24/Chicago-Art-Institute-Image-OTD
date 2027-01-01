@@ -136,25 +136,28 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
-## Column-Krater (Mixing Bowl)
+## A3: Massachusetts Dining Room, 1720
 
 <p align="center">
 
-<img src="https://www.artic.edu/iiif/2/4c8f7420-eab0-ab61-5004-fb78ffff27b6/full/1138,/0/default.jpg" width="600" height="auto"/>
+<img src="https://www.artic.edu/iiif/2/809ba0d7-86de-e6be-da7b-e92a9a7f5d9c/full/1200,/0/default.jpg" width="600" height="auto"/>
 
 </p>
 
-**Artist:** Attributed to the Painter of London E 489, Greek; Athens
+**Artist:** Designed by Narcissa Niblack Thorne, American, 1882–1966
 
-**Date:** about 450 BCE
+**Date:** c. 1940
 
-**Medium:** terracotta, red-figure
+**Medium:** Miniature room, mixed media
 
-[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/250)
+[View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/45320)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
