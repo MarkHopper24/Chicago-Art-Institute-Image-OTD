@@ -137,6 +137,7 @@
 
 
 
+
 <!-- ARTWORK_START -->
 
 ## A3: Massachusetts Dining Room, 1720
@@ -156,6 +157,8 @@
 [View this artwork at the Art Institute of Chicago](https://www.artic.edu/artworks/45320)
 
 <!-- ARTWORK_END -->
+
+
 
 
 
